@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Akanksha
 
-<!--
-**akankshashukla18/akankshashukla18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year Data Science student and an AI Automation Associate at Arise To Ascend. I like AI tools that show their work.
 
-Here are some ideas to get you started:
+**Start here**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [study-buddy](https://github.com/akankshashukla18/study-buddy): ask your notes a question and see the page behind the answer
+- [sentiment-analysis](https://github.com/akankshashukla18/sentiment-analysis): reads a movie review and shows the words that decided it
+- [script-to-storyboard](https://github.com/akankshashukla18/script-to-storyboard): turns a topic into a video plan and preview
+
+**Tools:** Python, scikit-learn, Streamlit, Gemini API, SQL
+
+Looking for an AI internship in Mumbai or remote. [Find me on LinkedIn](https://www.linkedin.com/in/akanksha-shukla-0737ab42b/).
